@@ -89,3 +89,33 @@
 .p3r em { font-style: normal; font-size: 22px; font-weight: 600; color: var(--deck-muted); text-align: center; transition: color .5s; }
 .p3r.is-on { opacity: 1; } .p3r.is-on i { background: var(--c); } .p3r.is-cur i { box-shadow: 0 0 14px var(--c); } .p3r.is-cur em { color: var(--deck-text); }
 @media (prefers-reduced-motion: reduce) { .p3c-bg, .p3s3-svg * { animation: none !important; } .p3s3-svg .v-tick, .p3s3-svg .v-ok { opacity: 1; } .p3s3-svg .v-flag, .p3s3-svg .v-hl { opacity: 0; } .p3c { transition: opacity .2s; } }
+
+/* Slide 4 — general blueprint: five set-up panels fanning into the 13-step feature pipeline */
+.p3b { position: relative; width: 1680px; height: 800px; }
+.p3b-tag { position: absolute; font-size: 24px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--deck-muted); }
+.p3b-p { position: absolute; top: 44px; width: 296px; height: 280px; box-sizing: border-box; overflow: hidden; padding: 18px 22px; display: flex; flex-direction: column; gap: 6px; border-radius: var(--deck-radius-lg); border: 2px solid color-mix(in srgb, var(--c) 55%, var(--deck-border)); background: color-mix(in srgb, var(--c) 8%, var(--deck-raised)); }
+.p3b-bg { position: absolute; inset: -60px; z-index: 0; pointer-events: none; background: radial-gradient(300px 240px at 25% 30%, color-mix(in srgb, var(--c) 28%, transparent), transparent 70%), radial-gradient(280px 240px at 80% 78%, color-mix(in srgb, var(--c) 18%, transparent), transparent 70%); animation: p3b-bg 13s ease-in-out infinite alternate; }
+@keyframes p3b-bg { from { transform: translate(-36px, -14px) scale(1); } to { transform: translate(40px, 22px) scale(1.12); } }
+.p3b-p > *:not(.p3b-bg) { position: relative; z-index: 1; } .p3b-fh, .p3b-ch { z-index: 1; }
+.p3b-pn { font-family: var(--deck-font-display); font-size: 58px; line-height: 1; font-weight: 700; color: var(--c); }
+.p3b-p h3 { margin: 0; font-family: var(--deck-font-display); font-size: 33px; line-height: 1.1; color: var(--deck-text); }
+.p3b-p p { margin: 0; font-size: 26px; line-height: 1.25; color: var(--deck-text-2); }
+.p3b-svg { position: absolute; left: 0; top: 0; width: 1680px; height: 800px; pointer-events: none; z-index: 2; }
+.p3b-ln { fill: none; stroke: var(--deck-accent); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; } .p3b-ln.dim { stroke: var(--deck-border-strong); }
+.p3b-fl { stroke-dasharray: 10 10; animation: p3b-flow 1s linear infinite; } @keyframes p3b-flow { to { stroke-dashoffset: -20; } }
+.p3b-hd { fill: var(--deck-accent); } .p3b-dt { fill: var(--deck-text); }
+.p3b-f { position: absolute; left: 0; top: 374px; width: 1680px; height: 426px; box-sizing: border-box; overflow: hidden; border-radius: var(--deck-radius-lg); border: 2px solid color-mix(in srgb, var(--c) 55%, var(--deck-border)); background: color-mix(in srgb, var(--c) 6%, var(--deck-raised)); }
+.p3b-f .p3b-bg { animation-duration: 14s; }
+.p3b-fh { position: absolute; left: 30px; right: 30px; top: 16px; display: flex; align-items: center; gap: 22px; }
+.p3b-fh h3 { margin: 0; font-family: var(--deck-font-display); font-size: 44px; color: var(--deck-text); }
+.p3b-lg { margin-left: auto; display: flex; gap: 36px; font-size: 26px; color: var(--deck-text-2); } .p3b-lg span { display: flex; align-items: center; gap: 12px; } .p3b-lg .p3b-hb { position: static; width: 36px; height: 36px; }
+.p3b-lg i.s { width: 34px; height: 20px; border-radius: 6px; border: 3px solid var(--deck-accent); background: color-mix(in srgb, var(--deck-accent) 14%, var(--deck-raised)); }
+.p3b-ch { position: absolute; left: 0; right: 0; top: 108px; height: 300px; }
+.p3b-svg2 { position: absolute; left: 0; top: 0; width: 1680px; height: 300px; pointer-events: none; z-index: 1; }
+.p3b-c { position: absolute; width: 206px; height: 112px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 4px; padding: 8px 14px; border-radius: var(--deck-radius); border: 3px solid var(--deck-accent); background: color-mix(in srgb, var(--deck-accent) 14%, var(--deck-raised)); animation: p3b-chip 10.4s linear infinite; animation-delay: calc(var(--i, 0) * .65s); }
+.p3b-c b { font-size: 28px; line-height: 1.1; color: var(--deck-text); } .p3b-cn { font-size: 22px; font-weight: 700; color: var(--deck-accent); }
+.p3b-c.is-you { border-color: var(--deck-text); background: color-mix(in srgb, var(--deck-text) 9%, var(--deck-raised)); } .p3b-c.is-you .p3b-cn { color: var(--deck-text-2); }
+.p3b-hb { position: absolute; right: -12px; top: -16px; width: 42px; height: 42px; } .p3b-hb .hb { fill: var(--deck-text); } .p3b-hb .hi { fill: var(--deck-bg); }
+.p3b-loop { border-style: dashed; border-color: var(--deck-muted); background: transparent; animation: none; flex-direction: row; align-items: center; } .p3b-loop b { color: var(--deck-text-2); font-size: 27px; }
+@keyframes p3b-chip { 0% { box-shadow: 0 0 0 0 transparent; transform: none; } 2% { box-shadow: 0 0 26px 2px var(--deck-accent); transform: scale(1.05); } 7% { box-shadow: 0 0 26px 2px var(--deck-accent); transform: scale(1.05); } 11%, 100% { box-shadow: 0 0 0 0 transparent; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .p3b-bg, .p3b-c, .p3b-fl { animation: none !important; } .p3b-dt { display: none; } }
