@@ -12,13 +12,11 @@
     <path class="d-ln d-fl" d="M60 70 V108"/><path class="d-hd" d="M60 118 l-9 -15 h18z"/><text class="d-t xs3" x="84" y="102">same answers</text>
     <rect class="d-box d-pulse" x="5" y="122" width="330" height="58" rx="12"/><text class="d-t s" x="170" y="159">okf-mcp · Rust server</text>
     <path class="d-ln d-fl" d="M215 184 V196"/><path class="d-hd" d="M215 206 l-9 -15 h18z"/>
-    <rect class="d-box" x="95" y="206" width="240" height="52" rx="12"/><text class="d-t s" x="215" y="241">any MCP client</text>
-    <circle class="d-dot" r="7"><animateMotion dur="2.4s" repeatCount="indefinite" path="M60 70 V108"/></circle></svg>`;
+    <rect class="d-box" x="95" y="206" width="240" height="52" rx="12"/><text class="d-t s" x="215" y="241">any MCP client</text></svg>`;
   const L = ["MCP clients", "stdio · HTTP", "MCP layer (rmcp)", "Query engine (okf-core)", "In-memory corpus"];
   const v2 = `<svg viewBox="0 0 340 262" class="p3d-svg" aria-hidden="true">
     ${L.map((t, i) => `<g class="${i === 3 ? "d-pulse" : ""}"><rect class="d-box${i === 0 ? " dim" : ""}" x="30" y="${i * 52}" width="280" height="42" rx="10"/><text class="d-t xs2" x="170" y="${i * 52 + 29}">${t}</text></g>`).join("")}
-    ${[0, 1, 2, 3].map((i) => `<path class="d-ln d-fl" d="M170 ${i * 52 + 42} V${i * 52 + 52}" style="stroke-width:3"/>`).join("")}
-    <circle class="d-dot" r="6"><animateMotion dur="3s" repeatCount="indefinite" path="M170 0 V250"/></circle></svg>`;
+    ${[0, 1, 2, 3].map((i) => `<path class="d-ln d-fl" d="M170 ${i * 52 + 42} V${i * 52 + 52}" style="stroke-width:3"/>`).join("")}</svg>`;
   const v3 = `<svg viewBox="0 0 340 262" class="p3d-svg" aria-hidden="true">
     ${PHASES.map(([n, fs], r) => `<text class="d-t xs3" x="0" y="${r * 44 + 30}">${n}</text>${fs.map((f, i) => {
       const x = 160 + i * 44, y = r * 44 + 22, done = DONE.includes(f), live = f === LIVE;

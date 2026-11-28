@@ -148,4 +148,5 @@
 .p3d-pills span.add { border: 2px solid var(--c); background: color-mix(in srgb, var(--c) 22%, var(--deck-raised)); color: var(--deck-text); animation: p3d-add 4s ease-in-out infinite; animation-delay: calc(var(--i) * .25s); }
 @keyframes p3d-add { 0%, 60%, 100% { box-shadow: none; } 20% { box-shadow: 0 0 16px var(--c); } }
 .p3d-pills p { flex: 0 0 100%; margin: 8px 0 0; display: flex; align-items: center; gap: 22px; font-size: 21px; color: var(--deck-muted); } .p3d-pills p b { display: flex; align-items: center; gap: 8px; font-weight: 500; white-space: nowrap; } .p3d-pills p i { display: inline-block; width: 26px; height: 14px; border-radius: 8px; } .p3d-pills p i.s { border: 2px dashed var(--deck-border-strong); } .p3d-pills p i.a { border: 2px solid var(--c); background: color-mix(in srgb, var(--c) 22%, var(--deck-raised)); }
-@media (prefers-reduced-motion: reduce) { .p3d-bg, .p3d-svg *, .p3d-pills span { animation: none !important; } }
+/* no looping animation inside the panels: only the reveal transition remains */
+.p3d-bg, .p3d-svg *, .p3d-pills span { animation: none !important; }
