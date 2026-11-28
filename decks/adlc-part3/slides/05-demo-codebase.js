@@ -28,7 +28,7 @@
   const P = [
     { c: "var(--deck-info)", h: "The concept", v: v1, b: ["NDAC knowledge-base retrieval as MCP tools", "The Python skill okf.py is the reference", "Rust, in memory, one binary", "Goal: same answers, low latency"] },
     { c: "var(--deck-ok)", h: "Architecture", v: v2, b: ["Cargo workspace: okf-core, okf-mcp, xtask", "Six tools: search, grep, get, neighbors, index, stats", "stdio and stateless HTTP", "About 3,100 notes held in memory"] },
-    { c: "var(--deck-wait)", h: "Roadmap", v: v3, b: ["16 features in 5 phases", "Each feature: own spec, branch and merge request", "Today’s demo: feature 002, the stdio MCP spike"] },
+    { c: "var(--deck-wait)", h: "Roadmap", v: v3, b: ["16 features in 5 phases", "Each feature: own spec, branch and merge request", "Done and merged: constitution, core loader with lexical search, CI enablement"] },
     { c: "color-mix(in srgb, var(--deck-delegated) 55%, var(--deck-danger))", h: "Our workflow", v: v4, b: ["Extra steps: clarify, checklists, analyze, converge", "Own code-review and e2e skills, each with an acceptance gate", "A constitution with 8 principles", "A factory log of every step"] },
   ];
   const html = `<div class="p3d" data-s="0">${P.map((p, k) => `
@@ -53,6 +53,6 @@
     html,
     onEnter(ctx) { apply(ctx, ctx.step, true); },
     onStep(step, dir, ctx) { apply(ctx, step, false); },
-    notes: "Message: what I am building with my ADLC workflow. Since Monday last week: an MCP server that makes the NDAC knowledge-base retrieval tools available. The existing Python skill okf.py is the reference implementation; the server is a high-performance in-memory service in Rust. Four panels, one click each: (1) the concept, (2) the Rust architecture, (3) the roadmap, (4) what I customised in the standard full Spec Kit workflow. Today's live demo implements feature 002. The repository is Nokia-internal: keep to architecture level.",
+    notes: "Message: what I am building with my ADLC workflow. Since Monday last week: an MCP server that makes the NDAC knowledge-base retrieval tools available. The existing Python skill okf.py is the reference implementation; the server is a high-performance in-memory service in Rust. Four panels, one click each: (1) the concept, (2) the Rust architecture, (3) the roadmap, (4) what I customised in the standard full Spec Kit workflow. Already done and merged: the constitution (000), the core loader with lexical search (001) and CI enablement (017). Today's live demo implements feature 002. The repository is Nokia-internal: keep to architecture level.",
   });
 })();
