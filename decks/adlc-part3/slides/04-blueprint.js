@@ -14,7 +14,7 @@
     ["specify", 0], ["clarify", 1], ["spec gate", 1], ["plan", 0], ["checklists", 0], ["plan gate", 1], ["tasks", 0],
     ["analyze", 0], ["implement", 0], ["converge", 0], ["code review", 1], ["e2e verification", 0], ["merge request", 1],
   ];
-  const PW = 296, PS = 346, CW = 206, CS = 236, CX0 = 30;
+  const PW = 296, PS = 346, CW = 200, CS = 236, CX0 = 30;
   const person = `<svg class="p3b-hb" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" class="hb"/><circle cx="20" cy="15" r="5.5" class="hi"/><path d="M9 31c1-7 6-10 11-10s10 3 11 10z" class="hi"/></svg>`;
   const panels = TOP.map((p, k) => `
     <div class="p3b-p" style="left:${k * PS}px;--c:${p.c}">
@@ -32,6 +32,14 @@
   }).join("");
   const fan = TOP.map((_, k) => `<path class="p3b-ln dim" d="M${k * PS + PW / 2} 324V346"/>`).join("") +
     `<path class="p3b-ln dim" d="M${PW / 2} 346H${4 * PS + PW / 2}"/><path id="p3b-fan" class="p3b-ln p3b-fl" d="M840 346V366"/><path class="p3b-hd" d="M840 374l-9 -15h18z"/>`;
+  // one continuous dotted line behind all 13 chips (row 1 left to right, elbow down, row 2 left to right) with an arrowhead in every gap
+  const cx = (c) => CX0 + c * CS + CW / 2, MY1 = 56, MY2 = 172 + 56, EY = 142;
+  const fpath = `M${cx(0)} ${MY1}H${cx(6)}V${EY}H${cx(0)}V${MY2}H${CX0 + 6 * CS - 2}`;
+  const heads = [];
+  for (let c = 1; c <= 6; c++) heads.push(`M${CX0 + c * CS - 3} ${MY1}l-15 -10v20z`);
+  heads.push(`M${cx(0)} 170l-10 -15h20z`);
+  for (let c = 1; c <= 6; c++) heads.push(`M${CX0 + c * CS - 3} ${MY2}l-15 -10v20z`);
+  const flow = `<path id="p3b-el" class="p3b-ln p3b-fl" d="${fpath}"/>${heads.map((d) => `<path class="p3b-hd" d="${d}"/>`).join("")}<circle r="7" class="p3b-dt"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#p3b-el"/></animateMotion></circle>`;
   const html = `
     <div class="p3b">
       <div class="p3b-tag" style="left:0;top:4px">Once per project</div>
@@ -43,8 +51,7 @@
           <div class="p3b-lg"><span><i class="s"></i>Skill runs</span><span>${person}You decide or review</span></div></div>
         <div class="p3b-ch">
           ${chips}
-          <svg class="p3b-svg2" viewBox="0 0 1680 300" aria-hidden="true"><path id="p3b-el" class="p3b-ln p3b-fl" d="M${CX0 + 6 * CS + CW / 2} 112V142H${CX0 + CW / 2}V172"/><path class="p3b-hd" d="M${CX0 + CW / 2} 174l-9 -15h18z"/>
-            <circle r="6" class="p3b-dt"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#p3b-el"/></animateMotion></circle></svg>
+          <svg class="p3b-svg2" viewBox="0 0 1680 300" aria-hidden="true">${flow}</svg>
           <div class="p3b-c p3b-loop" style="left:${CX0 + 6 * CS}px;top:172px"><b>↻ next feature</b></div>
         </div>
       </div>

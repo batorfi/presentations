@@ -1,4 +1,4 @@
-// Slide 14 — closing "Thanks for joining" with the same edge-branches background as the title page.
+// Slide 10 — closing "Thanks for joining" with the same edge-branches background as the title page.
 (() => {
   Deck.slide({
     id: "thanks",
