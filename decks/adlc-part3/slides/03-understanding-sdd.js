@@ -1,6 +1,6 @@
 // Slide 3 — Understanding the spec-driven development method. Spec: Notion "03 – Understanding the spec-driven development method".
 // Source of the thinking: Spec Kit's spec-driven.md (github.com/github/spec-kit). One card per core principle, each in its own colour with its own
-// looping visual and a soft background light; the previous card fades out as the next arrives. State 6 is the "why now" close.
+// looping visual and a soft background light; the previous card fades out as the next arrives. State 0 is the "why now" opener, states 1-6 are the principles.
 (() => {
   const P = [
     { c: "var(--deck-accent)", n: "Specifications as the lingua franca", s: "Lingua franca", t: "The specification is the primary artifact. Code is its expression in a particular language and framework.", note: "The power inversion: code stops being the source of truth." },
@@ -73,7 +73,7 @@
       <div class="p3c-bg"></div>
       <div class="p3c-txt"><span class="p3c-k">Principle ${i + 1} of 6</span><span class="p3c-no">${i + 1}</span><h2>${p.n}</h2><p>${p.t}</p>${p.note ? `<p class="p3c-note">${p.note}</p>` : ""}</div>
       <div class="p3c-vis">${V[i]}</div></section>`).join("");
-  const fin = `<section class="p3c p3c-fin" data-n="7" style="--c:var(--deck-accent)">
+  const fin = `<section class="p3c p3c-fin" data-n="0" style="--c:var(--deck-accent)">
       <div class="p3c-bg"></div>
       <h2 class="p3f-h">Why now</h2>
       <div class="p3f-row">
@@ -88,8 +88,8 @@
     const r = ctx.$(".p3s3"); if (!r) return;
     if (snap) r.classList.add("p3s3-snap");
     r.dataset.s = step;
-    r.querySelectorAll(".p3c").forEach((c) => { const k = +c.dataset.n - 1; c.classList.toggle("is-cur", k === step); c.classList.toggle("is-past", k < step); });
-    r.querySelectorAll(".p3r").forEach((c) => { const k = +c.dataset.n - 1; c.classList.toggle("is-on", k <= step); c.classList.toggle("is-cur", k === step); });
+    r.querySelectorAll(".p3c").forEach((c) => { const k = +c.dataset.n; c.classList.toggle("is-cur", k === step); c.classList.toggle("is-past", k < step); });
+    r.querySelectorAll(".p3r").forEach((c) => { const k = +c.dataset.n; c.classList.toggle("is-on", k <= step); c.classList.toggle("is-cur", k === step); });
     if (snap) { void r.offsetWidth; requestAnimationFrame(() => r.classList.remove("p3s3-snap")); }
   };
   Deck.slide({
@@ -102,6 +102,6 @@
     html,
     onEnter(ctx) { apply(ctx, ctx.step, true); },
     onStep(step, dir, ctx) { apply(ctx, step, false); },
-    notes: "Message: the specification is the primary artifact; code is its expression. Based on Spec Kit's spec-driven.md. Power inversion: code used to be the source of truth and specs drifted; in spec-driven development the specs generate the code, so maintenance means evolving specs and debugging means fixing the specs and plans. Walk the six principles, one click each: (1) specifications as the lingua franca, (2) executable specifications, (3) continuous refinement, (4) research-driven context, (5) bidirectional feedback, (6) branching for exploration. Last click: why now (AI capability, growing complexity, faster change) and the closing point: it amplifies engineers, it does not replace them. Note: the article states the benefits as claims without empirical evidence; keep the tone factual. The template mechanisms and the constitution come on later slides.",
+    notes: "Message: the specification is the primary artifact; code is its expression. Based on Spec Kit's spec-driven.md. Power inversion: code used to be the source of truth and specs drifted; in spec-driven development the specs generate the code, so maintenance means evolving specs and debugging means fixing the specs and plans. Open on why now (state 0): AI capability, growing complexity, faster change, and the framing point: it amplifies engineers, it does not replace them. Then walk the six principles, one click each: (1) specifications as the lingua franca, (2) executable specifications, (3) continuous refinement, (4) research-driven context, (5) bidirectional feedback, (6) branching for exploration. Note: the article states the benefits as claims without empirical evidence; keep the tone factual. The template mechanisms and the constitution come on later slides.",
   });
 })();
