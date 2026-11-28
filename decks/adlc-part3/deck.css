@@ -173,3 +173,21 @@
 .p3m-cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
 .p3m-card { display: flex; flex-direction: column; gap: 12px; padding: 20px 20px 22px; border-radius: var(--deck-radius-lg); border: 2px solid color-mix(in srgb, var(--c) 60%, var(--deck-border)); background: color-mix(in srgb, var(--c) 12%, var(--deck-raised)); }
 .p3m-card b { font-family: var(--deck-font-display); font-size: 34px; line-height: 1.1; color: var(--c); } .p3m-card span { font-size: 25px; line-height: 1.25; color: var(--deck-text-2); }
+
+/* Slide 7 — recap: key takeaways (same design as the Part 1 wrap-up) */
+.p3tk { display: flex; flex-direction: column; gap: 30px; height: 100%; }
+.p3tk-h { margin: 0; font-family: var(--deck-font-mono); font-size: 26px; letter-spacing: .1em; text-transform: uppercase; color: var(--deck-accent); }
+.p3tk-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); gap: 28px; }
+.p3tk-c { display: flex; align-items: center; gap: 24px; padding: 32px 34px; border: 3px solid var(--deck-border); border-top: 10px solid var(--c); border-radius: var(--deck-radius-lg); background: var(--deck-raised); }
+.p3tk-c svg { flex: none; width: 88px; height: 88px; overflow: visible; }
+.p3tk-c h3 { margin: 0 0 12px; font-family: var(--deck-font-display); font-size: 34px; line-height: 1.1; color: var(--deck-text); }
+.p3tk-c p { margin: 0; font-size: 24px; line-height: 1.36; color: var(--deck-text-2); }
+.p3tk-ln, .p3tk-ok, .p3tk-mut, .p3tk-mut2, .p3tk-pip, .p3tk-rip { fill: none; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.p3tk-ln { stroke: var(--c); } .p3tk-ok { stroke: var(--c); stroke-width: 5; }
+.p3tk-mut, .p3tk-mut2 { stroke: var(--deck-border-strong); } .p3tk-pip { stroke: var(--c); fill: var(--deck-raised); }
+.p3tk-rip { stroke: var(--c); }
+.p3tk-scan, .p3tk-dot, .p3tk-hub { fill: var(--c); } .p3tk-pip2 { fill: var(--deck-border-strong); }
+.p3tk-step { fill: color-mix(in srgb, var(--c) 28%, var(--deck-raised)); stroke: var(--c); stroke-width: 3; }
+.p3tk-n { display: flex; align-items: center; gap: 40px; padding: 24px 40px; border: 3px solid var(--deck-wait); border-left: 12px solid var(--deck-wait); border-radius: var(--deck-radius-lg); background: color-mix(in srgb, var(--deck-wait) 14%, var(--deck-raised)); }
+.p3tk-n h2 { margin: 0; flex: none; font-family: var(--deck-font-mono); font-size: 24px; letter-spacing: .1em; text-transform: uppercase; color: var(--deck-wait); }
+.p3tk-n p { margin: 0; font-family: var(--deck-font-display); font-size: 32px; line-height: 1.25; color: var(--deck-text); }
