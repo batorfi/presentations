@@ -28,9 +28,9 @@
   <script src="../../framework/plugins/morph.js?v=20261107a"></script>
   <script src="../../framework/plugins/background.js?v=20261107a"></script>
   <script src="../../framework/plugins/countdown.js?v=20261107a"></script>
-  <!-- <script src="../../framework/plugins/marquee.js?v=20261107a"></script>      scrolling headline  (s-marquee) -->
-  <!-- <script src="../../framework/plugins/panzoom.js?v=20261107a"></script>      pan & zoom big pictures (s-panzoom) -->
-  <!-- <script src="../../framework/plugins/typewriter.js?v=20261107a"></script>   typed text (s-typewriter) -->
+  <script src="../../framework/plugins/marquee.js?v=20261107a"></script>
+  <script src="../../framework/plugins/panzoom.js?v=20261107a"></script>
+  <script src="../../framework/plugins/typewriter.js?v=20261107a"></script>
   <script src="../../framework/plugins/storyline.js?v=20261107a"></script>
   <script src="../../framework/plugins/notes.js?v=20261107a"></script>
   <script src="../../framework/plugins/qr.js?v=20261107a"></script>
@@ -38,13 +38,17 @@
   <script src="../../framework/plugins/references.js?v=20261107a"></script>
   <script src="../../framework/plugins/menu.js?v=20261107a"></script>
   <script src="../../framework/themes/vernier/vernier.js?v=20261201a"></script>
+  <script src="../../speakers/zsolt-batorfi.js?v=20261107a"></script>
+  <script src="../../references/adlc-part3.js?v=20261128c"></script>
 
   <script>
     Deck.configure({
       title: "AI Software Factories",
       theme: "light",                      // "light" | "dark"
       transition: "slide",                 // "slide" | "fade" | "none"
-      countdown: { author: "[Speaker name]" },
+      countdown: { author: "Zsolt Batorfi", duration: "45 minutes" },   // lobby countdown: press K (or open with ?lobby)
+      references: "adlc-part3",                                         // sources and readings: Shift+R, markers [n], references slide
+      speaker: "zsolt-batorfi",                                         // profile card: key I, or …/#bio
       timer: { minutes: 45 },                 // new-deck.py --minutes sets this
       // background: "aurora",             // optional deck-wide animated background (docs/04-plugins.md)
       sections: [
@@ -75,7 +79,8 @@
   <script src="slides/14-measure.js?v=20261201a"></script>
   <script src="slides/15-roadmap.js?v=20261201a"></script>
   <script src="slides/16-recap.js?v=20261201a"></script>
-  <script src="slides/17-closing.js?v=20261201a"></script>
+  <script src="slides/17-closing.js?v=20261201b"></script>
+  <script src="slides/18-references.js?v=20261201a"></script>
 </head>
 <body></body>
 </html>

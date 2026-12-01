@@ -20,6 +20,7 @@ Deck.slide({
       <h1 class="s-hero" data-anim="up" data-delay="120">Questions?</h1>
       <p class="s-lead" data-anim="up" data-delay="260">Type it in the chat, or unmute and ask.</p>
       <div class="vn-meta asf-title-by" data-anim="fade" data-delay="420"><span style="color:var(--deck-text)">[Speaker name]</span><span>[email or handle]</span></div>
+      <div class="s-qr" data-anim="zoom" data-delay="600" data-qr="https://batorfi.github.io/presentations/decks/ai-software-factories/" data-label="Scan for the slides" data-caption="" data-size="170" data-layout="side"></div>
     </div>
   `,
   notes: "Open the floor.",
