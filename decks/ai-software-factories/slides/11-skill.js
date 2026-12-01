@@ -12,7 +12,7 @@
     section: "anatomy",
     title: "Skills",
     html: `
-      ${ASF.meta("08", "Anatomy", "skills/code-review/SKILL.md")}
+      ${ASF.meta("09", "Anatomy", "skills/code-review/SKILL.md")}
       <h2 class="s-title" data-anim="up">A skill is a spec the agent can run</h2>
       <div class="asf-code-wrap">
         <pre class="asf-code" data-anim="fade" data-delay="150">${src.map(([t, k, g], i) => `<span class="asf-ln k-${k}${g ? ` g-${g}` : ""}"><i>${String(i + 1).padStart(2, "0")}</i>${esc(t)}${first[g] === i ? `<em>${"①②③"[g - 1]}</em>` : ""}</span>`).join("")}</pre>

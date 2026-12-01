@@ -108,3 +108,7 @@
 .asf-recap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px; margin-top: 12px; }
 .asf-recap section { display: flex; flex-direction: column; gap: 14px; border-top: 1.5px solid var(--deck-text); padding-top: 22px; }
 .asf-remember { margin-top: auto !important; display: flex; flex-direction: column; gap: 12px; font-size: 40px !important; line-height: 1.25 !important; font-weight: 700; letter-spacing: -0.02em; padding-top: 24px; border-top: 1.5px solid var(--deck-accent); }
+
+/* Architecture slide */
+.asf-arch-slide { gap: 18px; }
+.asf-arch { width: 1680px; flex: 1; min-height: 0; height: auto; }

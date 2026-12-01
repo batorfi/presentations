@@ -7,7 +7,7 @@
     section: "run",
     title: "What a run looks like",
     html: `
-      ${ASF.meta("10", "Running it", "Agent run trace", "Illustrative")}
+      ${ASF.meta("11", "Running it", "Agent run trace", "Illustrative")}
       <div class="s-row" style="justify-content:space-between;align-items:flex-end">
         <h2 class="s-title" data-anim="up">The wait is at the gate</h2>
         <div class="asf-legend" data-anim="fade"><span><i class="is-model"></i>MODEL</span><span><i class="is-tool"></i>TOOL</span><span><i class="is-gate"></i>GATE</span></div>

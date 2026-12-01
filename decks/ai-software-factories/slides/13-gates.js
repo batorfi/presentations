@@ -10,7 +10,7 @@
     section: "run",
     title: "Where people decide",
     html: `
-      ${ASF.meta("09", "Running it", "Human gates")}
+      ${ASF.meta("10", "Running it", "Human gates")}
       <h2 class="s-title" data-anim="up">People decide at three gates</h2>
       <div class="asf-gates">
         <div class="asf-gates-head"><span></span><span class="vn-index">GATE</span><span class="vn-index">THE QUESTION</span><span class="vn-index">WHAT YOU CHECK</span><span class="vn-index">EVIDENCE</span></div>

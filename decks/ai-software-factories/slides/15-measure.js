@@ -13,7 +13,7 @@
     section: "run",
     title: "What to measure",
     html: `
-      ${ASF.meta("11", "Running it", "Metrics", "Illustrative data")}
+      ${ASF.meta("12", "Running it", "Metrics", "Illustrative data")}
       <h2 class="s-title" data-anim="up">Measure the flow, not the tokens</h2>
       <div class="asf-sm">
         ${M.map(([k, u, v, last, hi], i) => { const s = spark(v); return `<section class="asf-sm-cell" data-anim="up" data-delay="${150 + i * 100}">

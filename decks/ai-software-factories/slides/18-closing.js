@@ -16,7 +16,7 @@ Deck.slide({
       </g>
     </svg>
     <div class="asf-title-body">
-      <div class="vn-meta" data-anim="fade"><b>[14]</b><span>Q&amp;A</span></div>
+      <div class="vn-meta" data-anim="fade"><b>[15]</b><span>Q&amp;A</span></div>
       <h1 class="s-hero" data-anim="up" data-delay="120">Questions?</h1>
       <p class="s-lead" data-anim="up" data-delay="260">Type it in the chat, or unmute and ask.</p>
       <div class="vn-meta asf-title-by" data-anim="fade" data-delay="420"><span style="color:var(--deck-text)">[Speaker name]</span><span>[email or handle]</span></div>

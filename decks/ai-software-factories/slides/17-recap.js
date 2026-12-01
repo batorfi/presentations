@@ -6,7 +6,7 @@
     section: "close",
     title: "What to take home",
     html: `
-      ${ASF.meta("13", "Wrap-up", "Recap")}
+      ${ASF.meta("14", "Wrap-up", "Recap")}
       <h2 class="s-title" data-anim="up">Four things to take home</h2>
       <div class="asf-recap">
         ${T.map(([t, d], i) => `<section data-anim="up" data-delay="${150 + i * 100}"><span class="vn-index asf-acc">${String(i + 1).padStart(2, "0")}</span><h3 class="s-h3">${t}</h3><p class="s-small s-muted">${d}</p></section>`).join("")}

@@ -6,7 +6,7 @@
     section: "run",
     title: "Rolling it out",
     html: `
-      ${ASF.meta("12", "Running it", "Roll-out")}
+      ${ASF.meta("13", "Running it", "Roll-out")}
       <h2 class="s-title" data-anim="up">Start small, keep the line</h2>
       <svg class="s-svg vn" viewBox="0 0 1680 120" style="width:1680px;height:120px" aria-hidden="true">
         ${Vernier.ruler({ x: 0, y: 80, len: 1680, step: 20, mid: 6, major: 21, h: 7 })}
