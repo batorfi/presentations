@@ -11,7 +11,9 @@ framework/themes/<theme>/
   fonts.css    @font-face with the fonts embedded as base64 (works from file://)
   theme.css    maps the design-system variables onto the --deck-* roles
 ```
-Current theme: **KILN** (sand page, white raised surfaces, deep-teal rail, teal accent; Charter display + Inter + mono).
+Themes: **KILN** (sand page, white raised surfaces, deep-teal rail, teal accent; Charter display + Inter + mono), used by the ADLC decks,
+and **VERNIER** (instrument precision: hairlines, one amber accent, Geist + Geist Mono, plus a shape library) — see
+[themes/vernier/README.md](themes/vernier/README.md) and the demo deck `decks/ai-software-factories`.
 
 ## `--deck-*` roles
 

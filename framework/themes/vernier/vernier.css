@@ -1,0 +1,58 @@
+/* VERNIER shape library — styles and motion for the SVG primitives built by vernier.js.
+   Use inside <svg class="s-svg vn"> … . Strokes are hairlines; the accent is reserved for the one thing that matters.
+   Every loop is slow and mechanical and stops for reduced motion. */
+
+.vn .vn-hair   { stroke: var(--deck-border-strong); stroke-width: 1.5; fill: none; }
+.vn .vn-rule   { stroke: var(--deck-border); stroke-width: 1.5; fill: none; }
+.vn .vn-ink    { stroke: var(--deck-text); stroke-width: 1.5; fill: none; }
+.vn .vn-mute   { stroke: var(--deck-muted); stroke-width: 1.5; fill: none; }
+.vn .vn-acc    { stroke: var(--vn-accent-line); stroke-width: 2.5; fill: none; }
+.vn .vn-dash   { stroke-dasharray: 6 8; }
+.vn .vn-dot    { stroke-dasharray: 2 8; }
+.vn .vn-f-acc  { fill: var(--vn-accent-line); stroke: none; }
+.vn .vn-f-ink  { fill: var(--deck-text); stroke: none; }
+.vn .vn-f-mute { fill: var(--deck-muted); stroke: none; }
+.vn .vn-f-bg   { fill: var(--deck-bg); }
+.vn .vn-f-sub  { fill: var(--deck-accent-subtle); stroke: none; }
+.vn text { fill: var(--deck-text); font-family: var(--deck-font-sans); }
+.vn text.vn-t-mono { font-family: var(--deck-font-mono); fill: var(--deck-muted); letter-spacing: 0.04em; }
+.vn text.vn-t-acc { fill: var(--deck-accent); }
+.vn text.vn-t-mute { fill: var(--deck-muted); }
+
+/* Motion. transform-box keeps rotation around the shape's own centre. */
+.vn-spin, .vn-spin-slow, .vn-spin-rev, .vn-ping, .vn-grow-x, .vn-grow-y { transform-box: fill-box; transform-origin: center; }
+.vn-spin      { animation: vn-spin 12s linear infinite; }
+.vn-spin-slow { animation: vn-spin 60s linear infinite; }
+.vn-spin-rev  { animation: vn-spin 24s linear infinite reverse; }
+.vn-march     { stroke-dasharray: 8 8; animation: vn-march 1s linear infinite; }
+.vn-ping      { animation: vn-ping 2.4s ease-out infinite; }
+.vn-blink     { animation: vn-blink 2.4s steps(1) infinite; }
+.vn-scan-x    { animation: vn-scan-x var(--vn-scan-ms, 5s) cubic-bezier(.65,0,.35,1) infinite alternate; }
+.vn-scan-y    { animation: vn-scan-y var(--vn-scan-ms, 3s) linear infinite; }
+.vn-grow-x    { transform-origin: left center; animation: vn-grow-x 1.4s cubic-bezier(.65,0,.35,1) both; }
+.vn-draw      { stroke-dasharray: var(--vn-len, 1200); stroke-dashoffset: var(--vn-len, 1200); animation: vn-draw 1.8s cubic-bezier(.65,0,.35,1) forwards; }
+
+@keyframes vn-spin   { to { transform: rotate(360deg); } }
+@keyframes vn-march  { to { stroke-dashoffset: -32; } }
+@keyframes vn-ping   { 0% { transform: scale(.55); opacity: 1; } 100% { transform: scale(1.6); opacity: 0; } }
+@keyframes vn-blink  { 0%, 45%, 100% { opacity: 1; } 50%, 95% { opacity: .2; } }
+@keyframes vn-scan-x { from { transform: translateX(0); } to { transform: translateX(var(--vn-scan, 200px)); } }
+@keyframes vn-scan-y { from { transform: translateY(0); } to { transform: translateY(var(--vn-scan, 100px)); } }
+@keyframes vn-grow-x { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes vn-draw   { to { stroke-dashoffset: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .vn-spin, .vn-spin-slow, .vn-spin-rev, .vn-march, .vn-ping, .vn-blink, .vn-scan-x, .vn-scan-y, .vn-grow-x, .vn-draw { animation: none !important; stroke-dashoffset: 0; }
+  .vn-ping { opacity: 0; }
+}
+html[data-reduced-motion] .vn-spin, html[data-reduced-motion] .vn-spin-slow, html[data-reduced-motion] .vn-spin-rev,
+html[data-reduced-motion] .vn-march, html[data-reduced-motion] .vn-ping, html[data-reduced-motion] .vn-blink,
+html[data-reduced-motion] .vn-scan-x, html[data-reduced-motion] .vn-scan-y, html[data-reduced-motion] .vn-grow-x,
+html[data-reduced-motion] .vn-draw { animation: none !important; stroke-dashoffset: 0; }
+html[data-reduced-motion] .vn-ping { opacity: 0; }
+
+/* Mono label row used at the top of Vernier slides: [07] · TOPIC · SUBTOPIC */
+.vn-meta { display: flex; gap: 40px; font-family: var(--deck-font-mono); font-size: 20px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--deck-muted); }
+.vn-meta b { color: var(--deck-accent); font-weight: 500; }
+.vn-index { font-family: var(--deck-font-mono); font-size: 18px; color: var(--deck-muted); letter-spacing: 0.04em; }
+.vn-rule-top { border-top: 1.5px solid var(--deck-text); }

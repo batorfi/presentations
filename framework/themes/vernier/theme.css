@@ -1,0 +1,100 @@
+/* VERNIER theme — instrument precision: hairlines, scales, one amber accent, Geist + Geist Mono.
+   Maps tokens.css onto the --deck-* roles, plus a few theme-level refinements of the shared chrome
+   (title bar on the page with a hairline, square corners, mono labels, tighter display tracking). */
+
+:root {
+  --deck-font-display: var(--vn-font-sans);
+  --deck-font-sans: var(--vn-font-sans);
+  --deck-font-mono: var(--vn-font-mono);
+
+  --deck-letterbox: var(--vn-letterbox);
+  --deck-bg: var(--vn-page);
+  --deck-raised: var(--vn-raised);
+  --deck-sunken: var(--vn-sunken);
+  --deck-rail: var(--vn-rail);
+  --deck-rail-raised: var(--vn-rail-raised);
+
+  --deck-text: var(--vn-ink);
+  --deck-text-2: var(--vn-ink-2);
+  --deck-muted: var(--vn-mute);
+  --deck-on-accent: var(--vn-on-accent);
+  --deck-on-rail: var(--vn-ink);
+  --deck-muted-on-rail: var(--vn-mute);
+
+  --deck-border: var(--vn-rule);
+  --deck-border-strong: var(--vn-rule-strong);
+
+  --deck-accent: var(--vn-accent);
+  --deck-accent-hover: var(--vn-accent-hover);
+  --deck-accent-subtle: var(--vn-accent-subtle);
+  --deck-accent-on-rail: var(--vn-accent);
+  --deck-focus: var(--vn-accent-line);
+
+  --deck-wait: var(--vn-wait);           --deck-wait-bg: var(--vn-wait-bg);
+  --deck-ok: var(--vn-ok);               --deck-ok-bg: var(--vn-ok-bg);
+  --deck-delegated: var(--vn-delegated); --deck-delegated-bg: var(--vn-delegated-bg);
+  --deck-info: var(--vn-info);           --deck-info-bg: var(--vn-info-bg);
+  --deck-danger: var(--vn-danger);       --deck-danger-bg: var(--vn-danger-bg);
+
+  /* Square, drawn-not-rendered: almost no radius, no shadows except menus. */
+  --deck-radius-sm: 2px;
+  --deck-radius: 4px;
+  --deck-radius-lg: 6px;
+  --deck-radius-pill: 999px;
+  --deck-shadow-menu: 0 12px 32px rgba(22, 24, 26, 0.18), 0 1px 3px rgba(22, 24, 26, 0.12);
+
+  --deck-titlebar-h: 96px;
+  --deck-pad-x: 120px;
+  --deck-pad-top: 64px;
+  --deck-pad-bottom: 72px;
+  --deck-fs-hero: 132px;
+  --deck-fs-h1: 76px;
+  --deck-fs-h2: 54px;
+  --deck-fs-h3: 40px;
+  --deck-fs-lead: 34px;
+  --deck-fs-body: 30px;
+  --deck-fs-small: 24px;
+  --deck-fs-caption: 20px;
+  --deck-lh-tight: 1.0;
+  --deck-lh-body: 1.4;
+  --deck-gap: 32px;
+
+  --deck-ease: cubic-bezier(0.65, 0, 0.35, 1);
+  --deck-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --deck-slide-ms: 700;
+  --deck-el-ms: 600;
+
+  --deck-palette: #E5484D, #F2A33A, #14B8A6, #3B82F6, #8B5CF6, #16181A, #FFFFFF;
+  --deck-laser-default: #E5484D;
+  --deck-ink-default: #E5484D;
+
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --deck-shadow-menu: 0 12px 32px rgba(0, 0, 0, 0.55), 0 1px 3px rgba(0, 0, 0, 0.4);
+  color-scheme: dark;
+}
+
+/* ---- Theme-level refinements of the shared chrome ---- */
+.deck-titlebar { border-bottom: 1px solid var(--deck-border); }
+.deck-tb-kicker { font-family: var(--deck-font-mono); font-weight: 500; letter-spacing: 0.06em; }
+.deck-tb-title span { font-weight: 700; letter-spacing: -0.02em; }
+.deck-tb-ticks { height: 6px; gap: 3px; }
+.deck-tb-tick { height: 6px; border-radius: 0; }
+.deck-tb-tick.is-current { transform: scaleY(1.67); }
+.deck-tb-label { font-family: var(--deck-font-mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; }
+.deck-tb-count { font-family: var(--deck-font-mono); font-size: 20px; }
+.deck-tb-bar { height: 2px; }
+
+.s-hero { letter-spacing: -0.05em; }
+.s-title { letter-spacing: -0.04em; }
+.s-h2 { letter-spacing: -0.03em; }
+.s-h3 { letter-spacing: -0.02em; }
+.s-kicker { font-family: var(--deck-font-mono); font-weight: 500; letter-spacing: 0.06em; }
+.s-caption { font-family: var(--deck-font-mono); letter-spacing: 0.02em; }
+.deck-slide ul.s-list > li::before { width: 16px; height: 2px; border-radius: 0; top: 0.7em; left: 2px; }
+.s-card { border-radius: var(--deck-radius-sm); }
+.s-chip, .s-pill { font-family: var(--deck-font-mono); font-weight: 500; border-radius: var(--deck-radius-sm); letter-spacing: 0.02em; }
+.s-svg .accent { stroke: var(--vn-accent-line); }
+.s-svg .fill-accent { fill: var(--vn-accent-line); }
+.s-svg text { font-family: var(--deck-font-sans); }

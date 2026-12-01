@@ -1,0 +1,63 @@
+/* VERNIER design tokens. Hand-written (no upstream token JSON yet); keep in step with docs/themes/vernier/README.md.
+   Light on :root, dark on :root[data-theme="dark"]. Neutral greys plus ONE accent (amber).
+   Contrast against the page: text 16.6:1 / 16.3:1, muted 5.4:1 / 6.8:1, accent-text 4.9:1 / 9.1:1. */
+
+:root {
+  --vn-font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --vn-font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* Surfaces: one page colour, hairlines instead of boxes. */
+  --vn-page: #F7F7F5;
+  --vn-raised: #FCFCFB;
+  --vn-sunken: #EFEFEC;
+  --vn-rail: #F7F7F5;          /* the title bar sits on the page, separated by a hairline */
+  --vn-rail-raised: #DADCDF;
+  --vn-letterbox: #E9E9E6;
+
+  --vn-ink: #16181A;
+  --vn-ink-2: #3F4347;
+  --vn-mute: #62666B;
+  --vn-rule: #DADCDF;
+  --vn-rule-strong: #B9BDC2;
+
+  /* Amber. --vn-accent is the text-safe shade (4.9:1); --vn-accent-line is the brighter shade for strokes and large type. */
+  --vn-accent: #A35A07;
+  --vn-accent-line: #B8680A;
+  --vn-accent-hover: #8A4C05;
+  --vn-accent-subtle: #F6E9D6;
+  --vn-on-accent: #FFFFFF;
+
+  /* State colours (always paired with a word and a shape). */
+  --vn-wait: #7A5C00;     --vn-wait-bg: #F4ECD2;
+  --vn-ok: #2C7A47;       --vn-ok-bg: #E2F0E6;
+  --vn-delegated: #5B3FB0; --vn-delegated-bg: #ECE7F8;
+  --vn-info: #2F5BD3;     --vn-info-bg: #E3EAFB;
+  --vn-danger: #B42D25;   --vn-danger-bg: #FBE4E2;
+}
+
+:root[data-theme="dark"] {
+  --vn-page: #0E1012;
+  --vn-raised: #14171A;
+  --vn-sunken: #0A0B0D;
+  --vn-rail: #0E1012;
+  --vn-rail-raised: #2A2E33;
+  --vn-letterbox: #070809;
+
+  --vn-ink: #ECEDEE;
+  --vn-ink-2: #C3C6CA;
+  --vn-mute: #969BA1;
+  --vn-rule: #2A2E33;
+  --vn-rule-strong: #454A51;
+
+  --vn-accent: #F2A33A;
+  --vn-accent-line: #F2A33A;
+  --vn-accent-hover: #F7B95E;
+  --vn-accent-subtle: #2B2213;
+  --vn-on-accent: #0E1012;
+
+  --vn-wait: #F5C542;     --vn-wait-bg: #2A2410;
+  --vn-ok: #5FD98E;       --vn-ok-bg: #13261A;
+  --vn-delegated: #C49BFF; --vn-delegated-bg: #221A33;
+  --vn-info: #7FA2FF;     --vn-info-bg: #141E33;
+  --vn-danger: #FF6B5E;   --vn-danger-bg: #2E1614;
+}
