@@ -693,6 +693,38 @@
     hit.fn(e);
   });
 
+  // ---------- touch navigation (phones, tablets) ----------
+  // Navigation only: swipe left / right, or tap the right two thirds (next) / left third (previous).
+  // Mouse and pen are untouched (touch events only). Pinch-zoom still works (two fingers are ignored).
+  // Ignored while a presenter tool or popup is open, and on links, buttons, form fields, pan-zoom pictures
+  // and anything marked data-touch="ignore".
+  (() => {
+    const SWIPE = 50, TAP = 12, TAP_MS = 350, SWIPE_MS = 800;
+    const SKIP = 'a, button, input, select, textarea, label, summary, [contenteditable], [role="button"], .deck-titlebar, .s-panzoom, [data-touch="ignore"]';
+    let t0 = null, multi = false;
+    const blocked = (e) => document.body.classList.contains("tool-active") || Deck.hasLayer() || (e.target.closest && e.target.closest(SKIP));
+    document.documentElement.style.touchAction = "manipulation"; // no double-tap zoom delay
+    // Touch events, not pointer events: a horizontal pan makes the browser cancel the pointer, but touchend still arrives.
+    window.addEventListener("touchstart", (e) => {
+      if (e.touches.length > 1) { multi = true; t0 = null; return; }
+      multi = false;
+      const p = e.touches[0];
+      t0 = blocked(e) ? null : { x: p.clientX, y: p.clientY, t: performance.now() };
+    }, { passive: true });
+    window.addEventListener("touchcancel", () => { t0 = null; }, { passive: true });
+    window.addEventListener("touchend", (e) => {
+      if (!t0 || e.touches.length > 0) return;
+      const p = e.changedTouches[0], dx = p.clientX - t0.x, dy = p.clientY - t0.y, dt = performance.now() - t0.t;
+      t0 = null;
+      if (multi || (window.visualViewport && window.visualViewport.scale > 1.01)) return; // pinching or zoomed in
+      if (Math.abs(dx) >= SWIPE && Math.abs(dx) > Math.abs(dy) * 1.5 && dt < SWIPE_MS) {
+        dx < 0 ? next() : prev();
+      } else if (Math.abs(dx) < TAP && Math.abs(dy) < TAP && dt < TAP_MS) {
+        p.clientX < window.innerWidth / 3 ? prev() : next();
+      }
+    }, { passive: true });
+  })();
+
   // ---------- idle cursor hides itself while presenting ----------
   let idleTimer;
   function wake() {

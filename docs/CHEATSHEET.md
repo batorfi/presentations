@@ -66,6 +66,11 @@ Inline SVG: `<svg class="s-svg">` with `.ink .accent .fill-accent .fill-raised .
 **Z** lens · **S** spotlight · **P** timer · **B** background Animated/Still/Off · **E** panzoom explore · **Y** retype · **?** help · Esc close · Right-click menu.
 URL hash `#/7.2` = slide 7 step 2.
 
+## Touch (phones, tablets)
+Built into `deck.js`, on for every deck: swipe left / right, or tap the right two thirds (next) / left third (previous).
+Navigation only. Mouse and pen are unaffected; two-finger pinch-zoom still works. Ignored while a tool or popup is open and on
+links, buttons, form fields, the title bar, `.s-panzoom` and anything with `data-touch="ignore"`.
+
 ## Background themes (20)
 constellation flow aurora ripples grid orbits waves circuit contours bokeh network hexgrid metro lattice branches pcb facets radar zodiac lanes
 
