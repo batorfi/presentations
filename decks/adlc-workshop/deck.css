@@ -148,3 +148,13 @@ html[data-reduced-motion] .aw-ph img { animation: none; }
 .aw-refs li { display: grid; grid-template-columns: 52px 1fr; padding: 14px 0; border-bottom: 1.5px solid var(--deck-border); font-size: 21px; line-height: 1.3; }
 .aw-refs li a { color: var(--deck-muted); font-family: var(--deck-font-mono); font-size: 16px; word-break: break-all; text-decoration: none; }
 .aw-refs li b { font-weight: 600; }
+
+/* Why we built this workshop */
+.aw-why-h { margin: 18px 0 0; font-size: 64px; line-height: 1.06; font-weight: 700; letter-spacing: -0.035em; max-width: 1500px; }
+.aw-why-cols { margin-top: 44px; }
+.aw-why-cols .s-h3 { font-size: 36px; }
+.aw-why-k { font-family: var(--deck-font-mono); font-size: 20px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--vn-accent); }
+.aw-why-band { margin-top: auto; display: flex; flex-wrap: wrap; align-items: baseline; gap: 18px; background: var(--deck-text); color: var(--deck-bg); padding: 26px 36px; font-size: 38px; letter-spacing: -0.015em; }
+.aw-why-band b { font-weight: 700; }
+.aw-why-band .aw-acc { color: var(--vn-accent-line); }
+.aw-why-tail { margin-left: auto; font-family: var(--deck-font-mono); font-size: 18px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.7; }
