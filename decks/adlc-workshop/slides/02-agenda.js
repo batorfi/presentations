@@ -27,10 +27,10 @@
   }).join("");
   Deck.slide({
     id: "agenda",
-    section: "day",
+    section: "opening",
     title: "Agenda",
     html: `
-      ${AW.meta(12, "The day", "09:00–17:00")}
+      ${AW.meta(1, "Opening", "Agenda · 09:00–17:00")}
       <svg class="s-svg vn" viewBox="0 0 1680 140" style="width:1680px;height:140px" aria-label="The day from 09:00 to 17:00">
         <defs><pattern id="aw-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V10" style="stroke:var(--deck-border-strong);stroke-width:2"/></pattern></defs>
         ${band}
