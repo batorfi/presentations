@@ -1,0 +1,97 @@
+/* ADLC workshop opening deck — deck-only styles (prefix aw-). Theme: Vernier. Variables only, no raw colours or fonts. */
+
+.aw-acc { color: var(--deck-accent); }
+.s-svg.vn { overflow: visible; }
+
+/* Title, statement and begin slides: full-frame svg behind the text */
+.aw-frame { position: absolute; inset: 0; width: 1920px; height: 1080px; pointer-events: none; }
+.aw-title, .aw-begin { justify-content: center; }
+.aw-title-body { position: relative; display: flex; flex-direction: column; gap: 30px; max-width: 1160px; padding-left: 24px; }
+.aw-title-h { margin: 0; font-size: 92px; line-height: 0.98; font-weight: 700; letter-spacing: -0.045em; }
+.aw-title .s-lead { max-width: 900px; }
+
+/* Shared column grids */
+.aw-cols { display: grid; gap: 36px; margin-top: 28px; }
+.aw-cols.is-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.aw-cols.is-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.aw-col { display: flex; flex-direction: column; gap: 14px; border-top: 1.5px solid var(--deck-text); padding-top: 22px; }
+.aw-col .s-h3 { font-size: 40px; letter-spacing: -0.02em; }
+.aw-big { font-family: var(--deck-font-mono); font-size: 72px; line-height: 1; font-weight: 500; color: var(--vn-accent-line); letter-spacing: -0.02em; }
+
+/* The closing line on an amber rule */
+.aw-remember { margin-top: auto !important; display: flex; flex-direction: column; gap: 12px; font-size: 40px !important; line-height: 1.25 !important; font-weight: 700; letter-spacing: -0.02em; padding-top: 24px; border-top: 1.5px solid var(--deck-accent); }
+
+/* Value of the day */
+.aw-statement { font-size: 46px; line-height: 1.22; font-weight: 600; letter-spacing: -0.025em; max-width: 1560px; margin: 8px 0 0; }
+.aw-pipe { width: 1680px; height: 240px; margin-top: auto; }
+
+/* Statement slide */
+.aw-st { justify-content: center; }
+.aw-st .s-typewriter { margin-left: 24px; }
+.aw-st-sub { max-width: 1180px; margin: 28px 0 0 24px !important; padding-top: 24px; border-top: 1.5px solid var(--deck-accent); }
+
+/* Split: text left, figure right */
+.aw-split { display: grid; grid-template-columns: 787px 857px; gap: 36px; flex: 1; min-height: 0; align-items: center; }
+.aw-ticks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 26px; }
+.aw-ticks li { position: relative; padding-left: 64px; font-size: 34px; line-height: 1.25; }
+.aw-ticks li::before { content: ""; position: absolute; left: 0; top: 22px; width: 36px; border-top: 3px solid var(--vn-accent-line); }
+.aw-fig svg { width: 100%; height: 620px; }
+
+/* Adoption: three rows converge into one box */
+.aw-conv { display: grid; grid-template-columns: 1000px 220px 424px; gap: 18px; align-items: stretch; flex: 1; min-height: 0; margin-top: 12px; }
+.aw-rows { display: flex; flex-direction: column; border-top: 1.5px solid var(--deck-text); }
+.aw-rows > div { flex: 1; display: grid; grid-template-columns: 72px 1fr; align-items: center; border-bottom: 1.5px solid var(--deck-border); padding: 14px 0; }
+.aw-rows b { font-size: 34px; letter-spacing: -0.015em; }
+.aw-rows p { margin: 6px 0 0; }
+.aw-conv svg { width: 220px; height: 100%; }
+.aw-box { display: flex; flex-direction: column; justify-content: center; gap: 18px; padding: 36px; border: 2px solid var(--deck-accent); background: var(--deck-accent-subtle); }
+.aw-box b { font-size: 52px; line-height: 1.02; letter-spacing: -0.03em; }
+
+/* Teams */
+.aw-role svg { width: 120px; height: 120px; }
+.aw-note { margin-top: auto !important; font-family: var(--deck-font-mono); font-size: 22px; letter-spacing: 0.04em; color: var(--deck-muted); border-top: 1.5px solid var(--deck-border); padding-top: 20px; }
+
+/* Codebase choice */
+.aw-ab { display: grid; grid-template-columns: 1fr 1fr; flex: 1; min-height: 0; border: 1.5px solid var(--deck-border-strong); background: var(--deck-raised); margin-top: 20px; }
+.aw-ab > section { display: flex; flex-direction: column; gap: 20px; padding: 44px 48px; }
+.aw-ab > section + section { border-left: 1.5px solid var(--deck-border-strong); }
+.aw-ab-letter { font-family: var(--deck-font-mono); font-size: 150px; line-height: 0.9; font-weight: 500; color: var(--vn-accent-line); }
+.aw-ab .s-h3 { font-size: 46px; letter-spacing: -0.02em; }
+
+/* Take-home */
+.aw-th { display: grid; grid-template-columns: 1001px 643px; gap: 36px; flex: 1; min-height: 0; margin-top: 16px; }
+.aw-th ol { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid var(--deck-text); }
+.aw-th ol li { display: grid; grid-template-columns: 72px 1fr; padding: 20px 0; border-bottom: 1.5px solid var(--deck-border); font-size: 32px; line-height: 1.25; }
+.aw-kit { display: flex; flex-direction: column; gap: 18px; padding: 36px 40px; border-left: 4px solid var(--vn-accent-line); background: var(--deck-accent-subtle); }
+.aw-kit ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.aw-kit li { font-size: 30px; line-height: 1.2; }
+.aw-kit li::before { content: "◆ "; color: var(--vn-accent-line); font-size: 20px; vertical-align: 4px; }
+
+/* Agenda as a Gantt on a time ruler */
+.aw-gantt { width: 1680px; flex: 1; min-height: 0; margin-top: 8px; }
+.aw-gantt svg { width: 1680px; height: 100%; }
+.aw-gantt text { font-family: var(--deck-font-sans); fill: var(--deck-text); }
+.aw-gantt .aw-t { font-family: var(--deck-font-mono); fill: var(--deck-muted); font-size: 22px; letter-spacing: 0.02em; }
+.aw-gantt .aw-tag { font-family: var(--deck-font-mono); fill: var(--deck-accent); font-size: 18px; letter-spacing: 0.08em; }
+.aw-gantt .aw-brk { fill: var(--deck-muted); }
+
+/* Facilitator */
+.aw-fac { display: grid; grid-template-columns: 572px 1072px; gap: 36px; flex: 1; min-height: 0; margin-top: 12px; }
+.aw-fac-name { display: flex; flex-direction: column; gap: 18px; border-top: 1.5px solid var(--deck-text); padding-top: 26px; }
+.aw-fac-name b { font-size: 76px; line-height: 0.98; letter-spacing: -0.04em; }
+.aw-fac-role { font-family: var(--deck-font-mono); font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--deck-accent); line-height: 1.5; }
+.aw-fac-rows { display: flex; flex-direction: column; border-top: 1.5px solid var(--deck-text); }
+.aw-fac-rows > div { display: grid; grid-template-columns: 170px 1fr; gap: 20px; padding: 22px 0; border-bottom: 1.5px solid var(--deck-border); font-size: 28px; line-height: 1.3; }
+
+/* Let's begin */
+.aw-begin-body { position: relative; display: grid; grid-template-columns: 572px 1072px; gap: 36px; align-items: end; padding-left: 24px; }
+.aw-begin-no { font-size: 360px; line-height: 0.76; font-weight: 700; letter-spacing: -0.07em; }
+.aw-begin-main { display: flex; flex-direction: column; gap: 20px; padding-bottom: 12px; }
+.aw-begin-main .s-title { font-size: 104px; line-height: 1; margin: 0; }
+
+/* Agenda timetable under the band */
+.aw-ag { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(6, auto); column-gap: 72px; margin-top: 28px; border-top: 1.5px solid var(--deck-text); }
+.aw-ag-row { display: grid; grid-template-columns: 190px 1fr 140px; align-items: baseline; padding: 15px 0; border-bottom: 1.5px solid var(--deck-border); font-size: 28px; }
+.aw-ag-row .vn-index { font-size: 20px; }
+.aw-ag-row.is-brk { color: var(--deck-muted); }
+.aw-fac-rows > div { font-size: 31px; padding: 30px 0; }
