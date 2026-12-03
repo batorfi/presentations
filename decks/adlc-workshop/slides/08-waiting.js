@@ -9,11 +9,11 @@ Deck.slide({
       <div>
         <p class="s-lead" data-anim="up" style="margin-bottom:34px">Every month without a shared approach:</p>
         <ul class="aw-ticks">
-          <li data-step="1" data-anim="up">individual habits harden</li>
-          <li data-step="2" data-anim="up">unmanaged tools spread</li>
-          <li data-step="3" data-anim="up">the knowledge your agents need stays locked in people's heads</li>
+          <li data-anim="up" data-delay="550">individual habits harden</li>
+          <li data-anim="up" data-delay="900">unmanaged tools spread</li>
+          <li data-anim="up" data-delay="1250">the knowledge your agents need stays locked in people's heads</li>
         </ul>
-        <p class="s-body" data-step="4" data-anim="up" style="margin-top:44px;padding-top:24px;border-top:1.5px solid var(--deck-accent)">Starting is not a big-bang programme: <b>one pipeline, one codebase, one feature at a time</b> — exactly what we do today.</p>
+        <p class="s-body" data-anim="up" data-delay="1600" style="margin-top:44px;padding-top:24px;border-top:1.5px solid var(--deck-accent)">Starting is not a big-bang programme: <b>one pipeline, one codebase, one feature at a time</b> — exactly what we do today.</p>
       </div>
       <div class="aw-fig" data-anim="fade" data-delay="200">
         <svg class="s-svg vn" viewBox="0 0 857 620" aria-hidden="true">

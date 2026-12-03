@@ -11,3 +11,21 @@ window.AW = {
     return `${Vernier.ruler({ x: 0, y, len: w, step: w / 32, mid: 2, major: 4, h: 7 })}${hours}${mk}`;
   },
 };
+
+// Swiss-style photographic poster: black-and-white photo, one big flush-left headline, one amber bar.
+// layout: "bleed" (photo behind, scrim from the left) · "split" (photo on the right half) · "circle".
+window.AW_POSTER = ({ img, alt, layout = "bleed", no, kicker, title, sub, credit = "PHOTO · UNSPLASH · CC0" }) => `
+  <figure class="aw-ph is-${layout}" data-anim="fade"><img src="assets/photos/${img}" alt="${alt}"></figure>
+  <svg class="s-svg vn aw-frame" viewBox="0 0 1920 1080" aria-hidden="true">
+    ${Array.from({ length: 12 }, (_, i) => `<path class="vn-rule" d="M${120 + i * 143} 0V1080M${227 + i * 143} 0V1080" style="opacity:.35"/>`).join("")}
+    ${Vernier.cross({ x: 120, y: 980, s: 14, cls: "vn-ink" })}
+  </svg>
+  <div class="aw-poster-text">
+    <div class="aw-poster-top" data-anim="fade" data-delay="200"><span class="aw-poster-no">${no}</span><span>${kicker}</span></div>
+    <div class="aw-poster-main">
+      <span class="aw-poster-bar" data-anim="left" data-delay="350"></span>
+      <h2 class="aw-poster-h" data-anim="up" data-delay="250">${title}</h2>
+      <p class="aw-poster-sub" data-anim="up" data-delay="450">${sub}</p>
+    </div>
+    <div class="aw-poster-foot" data-anim="fade" data-delay="600"><span>${credit}</span><span>ADLC WORKSHOP</span></div>
+  </div>`;

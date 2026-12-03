@@ -1,10 +1,10 @@
 // 14 — Your facilitator.
 Deck.slide({
   id: "facilitator",
-  section: "begin",
+  section: "facilitator",
   title: "Your facilitator",
   html: `
-    ${AW.meta(13, "Let's begin", "Facilitator")}
+    ${AW.meta(13, "Facilitator", "Who leads the day")}
     <div class="aw-fac">
       <div class="aw-fac-name" data-anim="up">
         <b>Zsolt<br>Bátorfi</b>

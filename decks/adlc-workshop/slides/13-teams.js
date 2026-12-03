@@ -17,7 +17,7 @@
           ["driver", "Driver", "Runs the agents and the skills."],
           ["gate", "Gatekeeper", "Owns the decision at the gate — and never types the prompt they will approve."],
           ["observer", "Observer", "Captures what works and what breaks."],
-        ].map(([k, h, p], i) => `<div class="aw-col aw-role" data-step="${i + 1}" data-anim="up"><svg class="s-svg vn" viewBox="0 0 120 120" aria-hidden="true">${icon[k]}</svg><h3 class="s-h3">${h}</h3><p class="s-body s-muted">${p}</p></div>`).join("")}
+        ].map(([k, h, p], i) => `<div class="aw-col aw-role" data-anim="up" data-delay="${400 + i * 350}"><svg class="s-svg vn" viewBox="0 0 120 120" aria-hidden="true">${icon[k]}</svg><h3 class="s-h3">${h}</h3><p class="s-body s-muted">${p}</p></div>`).join("")}
       </div>
       <p class="aw-note" data-anim="fade" data-delay="300">EVERY HANDS-ON BLOCK STARTS WITH A SHORT LIVE DEMONSTRATION</p>
     `,

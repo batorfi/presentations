@@ -13,9 +13,9 @@ Deck.slide({
         ["Control", "Agents that run for hours make thousands of small decisions nobody shaped."],
         ["Ownership", "Code and intent flow to servers you do not control."],
         ["Collaboration", "When everyone drives their own agent, nobody sees who builds what, or how a change came to be."],
-      ].map(([h, p], i) => `<div class="aw-col" data-step="${i + 1}" data-anim="up"><span class="vn-index">0${i + 1}</span><h3 class="s-h3">${h}</h3><p class="s-body s-muted">${p}</p></div>`).join("")}
+      ].map(([h, p], i) => `<div class="aw-col" data-anim="up" data-delay="${400 + i * 350}"><span class="vn-index">0${i + 1}</span><h3 class="s-h3">${h}</h3><p class="s-body s-muted">${p}</p></div>`).join("")}
     </div>
-    <p class="aw-remember" data-step="5" data-anim="up">Vibe coding does not scale into an engineering organisation. <span class="aw-acc">An engineered process does.</span></p>
+    <p class="aw-remember" data-anim="up" data-delay="1900">Vibe coding does not scale into an engineering organisation. <span class="aw-acc">An engineered process does.</span></p>
   `,
   notes: "Ask the room: who already uses a coding agent daily? Then walk the four problems, one per click.",
 });

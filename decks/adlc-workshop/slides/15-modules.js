@@ -10,7 +10,7 @@ Deck.slide({
         ["MORNING", "Foundations", "Why agentic engineering needs a lifecycle; tools and models; the ADLC; the engineer's changing role; building your own pipeline."],
         ["MIDDAY", "Building your context", "Graphify the codebase into a knowledge graph, generate an LLM wiki, assemble a knowledge vault, connect it to the harness — and compare with and without."],
         ["AFTERNOON", "Practical spec-driven development", "Scaffolding, constitution, roadmap; one feature through specify, clarify, gates, plan, tasks, implement, independent review, e2e verification, docs, merge request."],
-      ].map(([t, h, p], i) => `<div class="aw-col" data-step="${i + 1}" data-anim="up"><span class="vn-index aw-acc">MODULE ${i + 1} · ${t}</span><h3 class="s-h3">${h}</h3><p class="s-body s-muted">${p}</p></div>`).join("")}
+      ].map(([t, h, p], i) => `<div class="aw-col" data-anim="up" data-delay="${400 + i * 350}"><span class="vn-index aw-acc">MODULE ${i + 1} · ${t}</span><h3 class="s-h3">${h}</h3><p class="s-body s-muted">${p}</p></div>`).join("")}
     </div>
     <svg class="s-svg vn" viewBox="0 0 1680 90" style="width:1680px;height:90px" aria-hidden="true">${AW.dayRuler({ y: 40 })}</svg>
   `,

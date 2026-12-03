@@ -7,14 +7,14 @@ Deck.slide({
   html: `
     ${AW.meta(11, "The day", "Definition of done")}
     <div class="aw-th">
-      <ol data-focus="reveal" data-focus-release>
+      <ol>
         ${[
           "Build a knowledge graph, an LLM wiki and a knowledge vault for a real codebase",
           "Write a constitution and see how it frames every agent decision",
           "Take one feature from intent to a merge request through every gate",
           "Review and decide on another team's specification and plan",
           "Draft an AI factory adoption canvas",
-        ].map((t, i) => `<li><span class="vn-index">0${i + 1}</span><span>${t}</span></li>`).join("")}
+        ].map((t, i) => `<li data-anim="up" data-delay="${150 + i * 200}"><span class="vn-index">0${i + 1}</span><span>${t}</span></li>`).join("")}
       </ol>
       <div class="aw-kit" data-anim="left" data-delay="200">
         <span class="vn-index aw-acc">TAKE-HOME KIT</span>

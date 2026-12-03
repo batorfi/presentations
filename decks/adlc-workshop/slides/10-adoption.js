@@ -19,7 +19,7 @@ Deck.slide({
         <path class="vn-rule" d="M0 93C120 93 100 280 220 280M0 280H220M0 467C120 467 100 280 220 280" style="stroke-width:2"/>
         <circle class="vn-f-acc" cx="218" cy="280" r="7"/>
       </svg>
-      <div class="aw-box" data-step="1" data-anim="zoom">
+      <div class="aw-box" data-anim="zoom" data-delay="900">
         <span class="vn-index aw-acc">RESULT</span>
         <b>AI software factory</b>
         <p class="s-body">A pipeline your teams own, run on models you choose, with accountability that stays with people.</p>
