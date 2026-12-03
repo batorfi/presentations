@@ -1,7 +1,7 @@
 // Deck helpers (not a slide). Mono meta row [NN] · SECTION · TOPIC, and a day ruler shared by several slides.
 window.AW = {
   meta(n, ...parts) {
-    return `<div class="vn-meta" data-anim="fade"><b>[${String(n).padStart(2, "0")}]</b>${parts.map((p) => `<span>${p}</span>`).join("")}</div>`;
+    return `<div class="vn-meta" data-anim="fade"><b>[${(typeof n === "number" ? String(n).padStart(2, "0") : n)}]</b>${parts.map((p) => `<span>${p}</span>`).join("")}</div>`;
   },
   // Day ruler 09:00–17:00 across w px; marker at hour h (decimal), e.g. 9.25 for 09:15.
   dayRuler({ w = 1680, y = 40, at = null, label = "" } = {}) {
@@ -29,3 +29,7 @@ window.AW_POSTER = ({ img, alt, layout = "bleed", no, kicker, title, sub, credit
     </div>
     <div class="aw-poster-foot" data-anim="fade" data-delay="600"><span>${credit}</span><span>ADLC WORKSHOP</span></div>
   </div>`;
+
+// Evidence slides: source line at the foot of the slide, and a big-number tile.
+AW.src = (...refs) => `<p class="aw-src" data-anim="fade" data-delay="900"><b>SOURCE</b>${refs.map((r) => `<span>${r}</span>`).join("")}</p>`;
+AW.stat = (n, unit, label, delay = 0) => `<div class="aw-stat" data-anim="up" data-delay="${delay}"><span class="aw-stat-n">${n}<small>${unit}</small></span><span class="aw-stat-l">${label}</span></div>`;
