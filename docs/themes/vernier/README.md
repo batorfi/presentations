@@ -70,6 +70,9 @@ Motion classes for any SVG element: `vn-spin`, `vn-spin-slow`, `vn-spin-rev`, `v
 ## Layout grid
 
 12 × 6 field grid on a 12 px baseline: margins 120 left/right, 156 top (title bar 96 + 60), 96 bottom; column 107, row 108, gutter 36.
+Theme values follow it (pad-top 60, pad-bottom 96, body 30/36, gap 36, every leading a multiple of 12).
+Lay slides out with `.vn-grid` and `.vn-c{1-12} .vn-w{1-12} .vn-r{1-6} .vn-h{1-6}` (start / span), and check with the
+overlay plugin `framework/plugins/grid.js` (**Shift+G**, or `?grid`). Demo deck: `decks/vernier-grid`.
 Spec sheets in [grid/](grid/) (regenerate with `python3 grid/render-grid-sheets.py`); full guidance in Notion (Vernier téma › Rácsrendszer).
 
 ## Charts

@@ -45,8 +45,8 @@
 
   --deck-titlebar-h: 96px;
   --deck-pad-x: 120px;
-  --deck-pad-top: 64px;
-  --deck-pad-bottom: 72px;
+  --deck-pad-top: 60px;      /* content starts at 156 = 13 u (see the layout grid) */
+  --deck-pad-bottom: 96px;   /* 8 u: the bottom margin is the larger one */
   --deck-fs-hero: 132px;
   --deck-fs-h1: 76px;
   --deck-fs-h2: 54px;
@@ -55,9 +55,17 @@
   --deck-fs-body: 30px;
   --deck-fs-small: 24px;
   --deck-fs-caption: 20px;
-  --deck-lh-tight: 1.0;
-  --deck-lh-body: 1.4;
-  --deck-gap: 32px;
+  --deck-lh-tight: 1.1;
+  --deck-lh-body: 1.2;       /* 30 / 36: the body line is the grid's 3 u */
+  --deck-gap: 36px;          /* one empty body line = the gutter */
+
+  /* Layout grid (Müller-Brockmann): 12 px baseline, 12 × 6 fields of 107 × 108 in 1680 × 828, gutters 36.
+     Read by the grid overlay plugin (Shift+G) and the .vn-grid utilities. */
+  --deck-grid-cols: 12;
+  --deck-grid-rows: 6;
+  --deck-grid-gutter: 36px;
+  --deck-grid-row: 108px;
+  --deck-grid-baseline: 12px;
 
   --deck-ease: cubic-bezier(0.65, 0, 0.35, 1);
   --deck-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
@@ -98,3 +106,16 @@
 .s-svg .accent { stroke: var(--vn-accent-line); }
 .s-svg .fill-accent { fill: var(--vn-accent-line); }
 .s-svg text { font-family: var(--deck-font-sans); }
+
+/* ---- Type on the 12 px baseline: every leading is a whole number of units ---- */
+.deck-slide { gap: 36px; }
+.deck-slide.no-titlebar { padding-top: calc(var(--deck-titlebar-h) + var(--deck-pad-top)); }  /* same fields with or without the title bar */
+.s-hero { line-height: 120px; }      /* 132 / 120 · 10 u */
+.s-title { line-height: 84px; }      /*  76 / 84  ·  7 u */
+.s-h2 { line-height: 60px; }         /*  54 / 60  ·  5 u */
+.s-h3 { line-height: 48px; }         /*  40 / 48  ·  4 u */
+.s-lead { line-height: 48px; }       /*  34 / 48  ·  4 u */
+.s-small { line-height: 36px; }      /*  24 / 36  ·  3 u */
+.s-caption { line-height: 24px; }    /*  20 / 24  ·  2 u */
+.deck-slide ul.s-list { gap: 24px; }
+.s-split { gap: 36px; grid-template-columns: 5fr 7fr; }

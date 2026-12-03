@@ -56,3 +56,13 @@ html[data-reduced-motion] .vn-ping { opacity: 0; }
 .vn-meta b { color: var(--deck-accent); font-weight: 500; }
 .vn-index { font-family: var(--deck-font-mono); font-size: 18px; color: var(--deck-muted); letter-spacing: 0.04em; }
 .vn-rule-top { border-top: 1.5px solid var(--deck-text); }
+
+/* ---- Layout grid utilities: 12 columns × 6 rows of fields (107 × 108), gutters 36. Place children by span. ----
+   <div class="vn-grid"><div class="vn-c1 vn-w4 vn-r1 vn-h6">text</div><div class="vn-c5 vn-w8 vn-r1 vn-h6">chart</div></div> */
+.vn-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: repeat(6, var(--deck-grid-row, 108px)); gap: var(--deck-grid-gutter, 36px); width: 100%; }
+.vn-grid > * { min-width: 0; min-height: 0; }
+.vn-grid.is-auto-rows { grid-template-rows: none; grid-auto-rows: auto; }
+.vn-c1 { grid-column-start: 1; } .vn-c2 { grid-column-start: 2; } .vn-c3 { grid-column-start: 3; } .vn-c4 { grid-column-start: 4; } .vn-c5 { grid-column-start: 5; } .vn-c6 { grid-column-start: 6; } .vn-c7 { grid-column-start: 7; } .vn-c8 { grid-column-start: 8; } .vn-c9 { grid-column-start: 9; } .vn-c10 { grid-column-start: 10; } .vn-c11 { grid-column-start: 11; } .vn-c12 { grid-column-start: 12; } 
+.vn-w1 { grid-column-end: span 1; } .vn-w2 { grid-column-end: span 2; } .vn-w3 { grid-column-end: span 3; } .vn-w4 { grid-column-end: span 4; } .vn-w5 { grid-column-end: span 5; } .vn-w6 { grid-column-end: span 6; } .vn-w7 { grid-column-end: span 7; } .vn-w8 { grid-column-end: span 8; } .vn-w9 { grid-column-end: span 9; } .vn-w10 { grid-column-end: span 10; } .vn-w11 { grid-column-end: span 11; } .vn-w12 { grid-column-end: span 12; } 
+.vn-r1 { grid-row-start: 1; } .vn-r2 { grid-row-start: 2; } .vn-r3 { grid-row-start: 3; } .vn-r4 { grid-row-start: 4; } .vn-r5 { grid-row-start: 5; } .vn-r6 { grid-row-start: 6; } 
+.vn-h1 { grid-row-end: span 1; } .vn-h2 { grid-row-end: span 2; } .vn-h3 { grid-row-end: span 3; } .vn-h4 { grid-row-end: span 4; } .vn-h5 { grid-row-end: span 5; } .vn-h6 { grid-row-end: span 6; } 

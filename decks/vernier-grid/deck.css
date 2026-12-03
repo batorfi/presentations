@@ -1,0 +1,36 @@
+/* The Vernier Grid — deck styles (prefix vg-). Every slide is one .vn-grid of 12 × 6 fields (107 × 108, gutters 36)
+   filling the 1680 × 828 content box. Press Shift+G to see it. Variables only. */
+
+.vg .vn-grid { height: 828px; flex: none; }
+.vg-head { display: flex; flex-direction: column; gap: 12px; }
+.vg-head .vn-meta { line-height: 24px; }
+.vg-head .s-title { margin: 0; }
+.vg-head .s-h2 { margin: 0; }
+.vg-tag { align-self: end; justify-self: end; font-family: var(--deck-font-mono); font-size: 20px; line-height: 24px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--deck-muted); }
+.vg-tag b { color: var(--deck-accent); font-weight: 500; }
+.vg-cell { border-top: 1.5px solid var(--deck-text); padding-top: 12px; display: flex; flex-direction: column; gap: 12px; }
+.vg-cell.is-acc { border-top-color: var(--deck-accent); }
+.vg-cell .vn-index { line-height: 24px; }
+.vg-panel { border: 1.5px solid var(--deck-border-strong); background: var(--deck-raised); padding: 24px; display: flex; flex-direction: column; gap: 12px; box-sizing: border-box; }
+.vg-panel.is-acc { border-color: var(--deck-accent); }
+.vg-fill { width: 100%; height: 100%; display: block; overflow: visible; }
+.vg-big { font-size: 96px; line-height: 108px; font-weight: 700; letter-spacing: -0.05em; }
+.vg-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.vg-list li { display: grid; grid-template-columns: 72px 1fr; padding: 12px 0; border-top: 1.5px solid var(--deck-border); }
+.vg-list li:last-child { border-bottom: 1.5px solid var(--deck-border); }
+.vg-list li b { display: block; font-size: 30px; line-height: 36px; }
+.vg-list li span.s-small { display: block; }
+.vg-baseline { background-image: repeating-linear-gradient(to bottom, transparent 0 11px, var(--deck-border) 11px 12px); }
+.vg-spec { display: grid; grid-template-columns: 393px 1fr; column-gap: 36px; align-items: baseline; }
+.vg-spec .vn-index { color: var(--deck-accent); }
+.vg-full { position: absolute; inset: 0; width: 1920px; height: 1080px; pointer-events: none; }
+.vg-key { display: inline-flex; align-items: center; justify-content: center; min-width: 96px; height: 72px; padding: 0 24px; border: 2px solid var(--deck-text); border-bottom-width: 6px; font-family: var(--deck-font-mono); font-size: 30px; font-weight: 500; }
+
+/* Poster */
+.vg-poster { padding-left: 120px; }
+.vg-ph { position: absolute; inset: 0; margin: 0; overflow: hidden; }
+.vg-ph img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.15); mix-blend-mode: multiply; }
+:root[data-theme="dark"] .vg-ph img { mix-blend-mode: normal; opacity: 0.6; filter: grayscale(1) contrast(1.25) brightness(0.9); }
+.vg-ph::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, color-mix(in srgb, var(--deck-bg) 94%, transparent) 0%, color-mix(in srgb, var(--deck-bg) 82%, transparent) 40%, transparent 72%); }
+.vg-poster-h { margin: 0; font-size: 168px; line-height: 144px; font-weight: 700; letter-spacing: -0.06em; }
+.vg-bar { width: 143px; height: 12px; background: var(--deck-accent); }

@@ -33,7 +33,7 @@ window.ASF_SECTION = (n, title, lead) => {
 window.ASF_POSTER = ({ img, alt, layout = "bleed", no, kicker, title, sub, credit = "PHOTO · UNSPLASH · CC0" }) => `
   <figure class="asf-ph is-${layout}" data-anim="fade"><img src="assets/photos/${img}" alt="${alt}"></figure>
   <svg class="s-svg vn asf-poster-grid" viewBox="0 0 1920 1080" aria-hidden="true">
-    ${Array.from({ length: 13 }, (_, i) => `<path class="vn-rule" d="M${120 + i * 140} 0V1080" style="opacity:.55"/>`).join("")}
+    ${Array.from({ length: 12 }, (_, i) => `<path class="vn-rule" d="M${120 + i * 143} 0V1080M${227 + i * 143} 0V1080" style="opacity:.45"/>`).join("")}
     ${Vernier.cross({ x: 120, y: 980, s: 14, cls: "vn-ink" })}
   </svg>
   <div class="asf-poster-text">

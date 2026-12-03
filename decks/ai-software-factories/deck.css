@@ -13,17 +13,17 @@
 
 /* Agenda */
 .asf-agenda + svg { margin-bottom: auto; }
-.asf-agenda { margin-top: auto !important; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; border-top: 1.5px solid var(--deck-text); padding-top: 28px; margin-top: 40px; }
+.asf-agenda { margin-top: auto !important; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px; border-top: 1.5px solid var(--deck-text); padding-top: 28px; margin-top: 40px; }
 .asf-agenda-item { display: flex; flex-direction: column; gap: 12px; }
 .asf-agenda-item b { font-size: 52px; letter-spacing: -0.02em; }
 .s-svg.vn { overflow: visible; }
 
 /* Section divider */
 .asf-section { justify-content: space-between; }
-.asf-section-body { display: grid; grid-template-columns: 7fr 4fr; gap: 96px; align-items: center; flex: 1; }
+.asf-section-body { display: grid; grid-template-columns: 965px 536px; column-gap: 179px; /* 7 cols · 1 col gap · 4 cols */ align-items: center; flex: 1; }
 .asf-section-main { display: flex; flex-direction: column; gap: 18px; }
 .asf-section-no { font-size: 320px; line-height: 0.78; font-weight: 700; letter-spacing: -0.07em; }
-.asf-section-main .s-title { font-size: 96px; }
+.asf-section-main .s-title { font-size: 96px; line-height: 96px; }
 .asf-section-list { display: flex; flex-direction: column; border-top: 1.5px solid var(--deck-border); }
 .asf-section-list > div { display: grid; grid-template-columns: 64px 1fr auto; align-items: baseline; padding: 20px 0; border-bottom: 1.5px solid var(--deck-border); font-size: 32px; }
 .asf-section-list > div.is-now { color: var(--deck-accent); font-weight: 700; }
@@ -31,13 +31,13 @@
 .asf-section-list > div.is-done { color: var(--deck-muted); }
 
 /* Before / after */
-.asf-ba { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; flex: 1; min-height: 0; }
+.asf-ba { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; flex: 1; min-height: 0; }
 .asf-ba-side { display: flex; flex-direction: column; gap: 20px; padding: 32px 36px; border: 1.5px solid var(--deck-border); background: var(--deck-raised); }
 .asf-ba-side.is-new { border-color: var(--deck-accent); }
 .asf-ba-side svg { width: 100%; height: 260px; }
 
 /* Three shifts */
-.asf-shifts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; margin-top: 24px; }
+.asf-shifts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; margin-top: 36px; }
 .asf-shift { display: flex; flex-direction: column; gap: 16px; border-top: 1.5px solid var(--deck-text); padding-top: 24px; }
 .asf-shift-from { font-size: 34px; color: var(--deck-muted); text-decoration: line-through; text-decoration-thickness: 2px; }
 .asf-shift .s-h3 { font-size: 48px; }
@@ -50,7 +50,7 @@
 .asf-st-out { position: absolute; width: 200px; font-family: var(--deck-font-mono); font-size: 18px; color: var(--deck-muted); line-height: 1.5; }
 
 /* Agent */
-.asf-agent { display: grid; grid-template-columns: 5fr 6fr; gap: 56px; flex: 1; min-height: 0; align-items: center; }
+.asf-agent { display: grid; grid-template-columns: 679px 965px; gap: 36px; /* 5 | 7 */ flex: 1; min-height: 0; align-items: center; }
 .asf-agent-text { display: flex; flex-direction: column; gap: 28px; }
 .asf-agent-fig svg { width: 100%; height: 760px; }
 .asf-steps { list-style: none; margin: 8px 0 0; padding: 0; border-top: 1.5px solid var(--deck-text); }
@@ -64,7 +64,7 @@
 .asf-fo { font-family: var(--deck-font-sans); font-size: 20px; line-height: 1.35; color: var(--deck-text); }
 
 /* Skill code */
-.asf-code-wrap { display: grid; grid-template-columns: 7fr 4fr; gap: 56px; flex: 1; min-height: 0; }
+.asf-code-wrap { display: grid; grid-template-columns: 965px 679px; gap: 36px; /* 7 | 5 */ flex: 1; min-height: 0; }
 .asf-code { margin: 0; padding: 18px 0; border-top: 1.5px solid var(--deck-text); border-bottom: 1.5px solid var(--deck-border); font-family: var(--deck-font-mono); font-size: 25px; line-height: 1.6; color: var(--deck-text); white-space: pre; }
 .asf-ln { display: block; position: relative; padding-right: 48px; }
 .asf-ln i { font-style: normal; display: inline-block; width: 56px; color: var(--deck-muted); font-size: 18px; }
@@ -92,25 +92,25 @@
 .asf-legend i.is-gate { border: 2px solid var(--deck-accent); background: var(--deck-accent-subtle); box-sizing: border-box; }
 
 /* Small multiples */
-.asf-sm { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px; margin-top: 20px; }
+.asf-sm { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px; margin-top: 36px; }
 .asf-sm-cell { display: flex; flex-direction: column; gap: 12px; border-top: 1.5px solid var(--deck-text); padding-top: 18px; }
 .asf-sm-head { display: flex; flex-direction: column; gap: 4px; }
 .asf-sm-val { font-size: 96px; font-weight: 700; letter-spacing: -0.05em; line-height: 1; }
 
 /* Roadmap */
-.asf-road { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px; }
+.asf-road { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px; }
 .asf-road section { display: flex; flex-direction: column; gap: 12px; padding-left: 20px; border-left: 1.5px solid var(--deck-border-strong); }
 .asf-road section.is-now { border-left-color: var(--deck-accent); }
 .asf-road section.is-now .vn-index { color: var(--deck-accent); }
 .asf-road b { font-size: 36px; letter-spacing: -0.02em; }
 
 /* Recap */
-.asf-recap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px; margin-top: 12px; }
+.asf-recap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px; margin-top: 36px; }
 .asf-recap section { display: flex; flex-direction: column; gap: 14px; border-top: 1.5px solid var(--deck-text); padding-top: 22px; }
 .asf-remember { margin-top: auto !important; display: flex; flex-direction: column; gap: 12px; font-size: 40px !important; line-height: 1.25 !important; font-weight: 700; letter-spacing: -0.02em; padding-top: 24px; border-top: 1.5px solid var(--deck-accent); }
 
 /* Architecture slide */
-.asf-arch-slide { gap: 18px; }
+.asf-arch-slide { gap: 24px; }
 .asf-arch { width: 1680px; flex: 1; min-height: 0; height: auto; }
 
 /* Swiss photographic posters (asf-poster). Black-and-white photo, one flush-left headline on a 12-column grid, one amber bar.

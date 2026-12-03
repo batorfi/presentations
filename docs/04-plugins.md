@@ -212,3 +212,10 @@ List shape (`references/<slug>.js`; text is a string or `{ en, hu }`):
 `{ title, categories: [{ id, label, icon?, items: [{ id, title, desc, url, placeholder? }] }] }`. Category ids with an icon: `sources readings videos repos tools other`. The number of an item is its position in the list. Long lists continue on numbered slides, and a category continues on the next slide with "(continued)". Entries marked `placeholder: true` show a "Placeholder" tag and log a console warning until you replace them.
 
 The overlay opens with **Shift+R**, the right-click menu, a click on a marker or the "Links" button on the slide. It lists every item by category and shows the items cited on the current slide first ("This slide"). Each item shows the slides that cite it, and a click jumps there. *Copy all links* and *Export Markdown* are in the bar. It is a real responsive page, so it works on a phone. API: `Deck.references.open(id?) / close() / toggle() / markdown() / items`. The list is public once the deck is published.
+
+## Grid overlay (`plugins/grid.js`)
+
+**Shift+G** draws the layout grid over the current slide: content frame, column × row fields, gutters, numbered columns and rows,
+and the baseline. Open a deck with `?grid` to start with it on. It reads `--deck-grid-cols`, `--deck-grid-rows`, `--deck-grid-gutter`,
+`--deck-grid-row` and `--deck-grid-baseline` from the theme (Vernier sets 12 × 6, 36, 108, 12) plus the `--deck-pad-*` and
+`--deck-titlebar-h` values; a theme without them gets 12 columns with `--deck-gap` gutters. Pointer events pass through.

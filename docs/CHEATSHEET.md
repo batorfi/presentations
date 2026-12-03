@@ -63,7 +63,7 @@ Inline SVG: `<svg class="s-svg">` with `.ink .accent .fill-accent .fill-raised .
 
 ## Keys (presenting)
 →/Space/PgDn next · ←/PgUp prev · Home/End · **G/O** storyline · **I** speaker card (Shift+I contact QR codes) · **Shift+R** references (sources, readings, videos, repos) · **N** notes board (Enter new note, drag, E export .md) · **F** fullscreen · **K** countdown lobby · **T** theme · **L** laser · **A** text (click, type; C colour, wheel/[ ] size, Delete) · **Shift+X** clear all · **H** highlighter (wheel or [ ] width, M keep/fade, C colour, U undo, X clear) · **D** draw (1–5 shapes, C colour, X clear, U undo) ·
-**Z** lens · **S** spotlight · **P** timer · **B** background Animated/Still/Off · **E** panzoom explore · **Y** retype · **?** help · Esc close · Right-click menu.
+**Z** lens · **S** spotlight · **P** timer · **B** background Animated/Still/Off · **Shift+G** layout grid overlay (`?grid` in the URL) · **E** panzoom explore · **Y** retype · **?** help · Esc close · Right-click menu.
 URL hash `#/7.2` = slide 7 step 2.
 
 ## Touch (phones, tablets)
