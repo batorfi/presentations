@@ -1,3 +1,23 @@
+/* Warm palette for this deck (light theme only). Overrides the neutral Vernier greys with warm paper tones;
+   the shared theme is untouched. Contrast on --vn-page: ink 15.4:1, ink-2 9.1:1, mute 5.3:1, accent 4.8:1. */
+:root:not([data-theme="dark"]) {
+  --vn-page: #F5F0E8;
+  --vn-raised: #FBF8F3;
+  --vn-sunken: #ECE5DA;
+  --vn-rail: #F5F0E8;
+  --vn-rail-raised: #DCD3C6;
+  --vn-letterbox: #E7DFD2;
+  --vn-ink: #1C1915;
+  --vn-ink-2: #454038;
+  --vn-mute: #69625A;
+  --vn-rule: #DED5C8;
+  --vn-rule-strong: #BEB4A5;
+  --vn-accent: #A2560A;
+  --vn-accent-line: #BC690C;
+  --vn-accent-hover: #864605;
+  --vn-accent-subtle: #F3E1C7;
+}
+
 /* ADLC workshop opening deck — deck-only styles (prefix aw-). Theme: Vernier. Variables only, no raw colours or fonts. */
 
 .aw-acc { color: var(--deck-accent); }
